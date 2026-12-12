@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Arnab Manna</title>
+  <meta name="description" content="About Arnab Manna, Web Developer and CSE graduate.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Arnab<span>.</span></a>
+      <ul id="menu" class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌓</button>
+      <button class="icon-btn nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section reveal about-intro" aria-labelledby="about-h">
+      <picture>
+      <source srcset="assets/profile.webp" type="image/webp">
+      <img class="avatar avatar-sm" src="assets/profile.png" width="480" height="480" alt="Portrait of Arnab Manna in an orange hoodie">
+    </picture>
+      <div>
+        <h1 id="about-h" class="section-title">About Me</h1>
+        <p class="lead">I'm Arnab Manna, a Web Developer with a passion for crafting clean, responsive and interactive web applications. I like turning ideas into fast, accessible interfaces that feel good on every device, from sorting visualizers to weather dashboards.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="edu-h">
+      <h2 id="edu-h" class="section-title">Education</h2>
+      <div class="grid grid-3">
+        <article class="card"><h3>B.Tech, Computer Science &amp; Engineering</h3><p>JIS University, Kolkata</p><p class="meta">Sep 2021 - Jun 2025<br>CGPA 8.65</p></article>
+        <article class="card"><h3>Class XII (WBCHSE)</h3><p>Ghatal Y.S.S Vidyapith (H.S)</p><p class="meta">May 2021<br>84.8%</p></article>
+        <article class="card"><h3>Class X (WBBSE)</h3><p>Khanjapur Union High School</p><p class="meta">May 2019<br>86.86%</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="int-h">
+      <h2 id="int-h" class="section-title">Career Interests &amp; Approach</h2>
+      <div class="grid grid-2">
+        <article class="card"><h3>Career Interests</h3><p>Frontend engineering and interactive UI, growing toward full-stack work with React, Node.js, Express and MongoDB. I also enjoy algorithms and data structures, which is why I built a sorting visualizer.</p></article>
+        <article class="card"><h3>Development Approach</h3><p>Semantic HTML first, mobile-first CSS, readable JavaScript, and Git for every change. I test on different screen sizes and keep accessibility in mind.</p></article>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="ach-h">
+      <h2 id="ach-h" class="section-title">Achievements</h2>
+      <article class="card">
+        <ul class="plain-list">
+          <li>Solved 300+ problems on LeetCode.</li>
+          <li>Solved 150+ problems on GeeksforGeeks.</li>
+          <li>1-star coder on CodeChef (max rating 1294).</li>
+          <li>Global rank 2194 in CodeChef Starters 125.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section reveal" aria-labelledby="str-h">
+      <h2 id="str-h" class="section-title">Core Strengths</h2>
+      <div class="grid grid-3">
+        <article class="card skill">Clean, Semantic Code</article>
+        <article class="card skill">Responsive Design</article>
+        <article class="card skill">Interactive JavaScript</article>
+        <article class="card skill">Data Structures &amp; Algorithms</article>
+      </div>
+      <p class="center"><a class="btn" href="assets/resume.pdf" download>⬇ Download Resume</a></p>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Arnab Manna. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="social" href="https://github.com/ArnabM10" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub"><img class="mono" src="assets/icons/github.svg" alt="" width="28"
+              height="28"></a></li>
+        <li><a class="social" href="https://www.linkedin.com/in/arnab-manna24/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin.svg" alt="" width="28" height="28"></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

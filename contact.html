@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Arnab Manna</title>
+  <meta name="description" content="Get in touch with Arnab Manna.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Arnab<span>.</span></a>
+      <ul id="menu" class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌓</button>
+      <button class="icon-btn nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section" aria-labelledby="contact-h">
+      <h1 id="contact-h" class="section-title">Contact Me</h1>
+      <div class="grid grid-2">
+        <!-- Direct contact details -->
+        <article class="card reveal">
+          <h2>Let's connect</h2>
+          <ul class="contact-list">
+            <li>📧 <a href="mailto:arnabmanna221@gmail.com">arnabmanna221@gmail.com</a></li>
+            <li>💻 <a href="https://github.com/ArnabM10" target="_blank" rel="noopener noreferrer">github.com/ArnabM10</a></li>
+            <li>🔗 <a href="https://www.linkedin.com/in/arnab-manna24/" target="_blank" rel="noopener noreferrer">linkedin.com/in/arnab-manna24</a></li>
+            <li>📍 Ghatal, Paschim Medinipur, West Bengal, India</li>
+          </ul>
+        </article>
+
+        <!-- Contact form: HTML5 attributes + JS validation (js/script.js) -->
+        <article class="card reveal">
+          <h2>Send a message</h2>
+          <form id="contact-form" novalidate>
+            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" minlength="2" autocomplete="name" required aria-describedby="name-err"><span class="error" id="name-err" aria-live="polite"></span></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><span class="error" id="email-err" aria-live="polite"></span></div>
+            <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" minlength="3" required aria-describedby="subject-err"><span class="error" id="subject-err" aria-live="polite"></span></div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-err"></textarea><span class="error" id="message-err" aria-live="polite"></span></div>
+            <button class="btn" type="submit">Send message</button>
+            <p id="form-status" class="success" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Arnab Manna. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="social" href="https://github.com/ArnabM10" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub"><img class="mono" src="assets/icons/github.svg" alt="" width="28"
+              height="28"></a></li>
+        <li><a class="social" href="https://www.linkedin.com/in/arnab-manna24/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin.svg" alt="" width="28" height="28"></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arnab Manna | Web Developer</title>
+  <meta name="description" content="Portfolio of Arnab Manna, Web Developer in Kolkata, India.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Sticky navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Arnab<span>.</span></a>
+      <ul id="menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌓</button>
+      <button class="icon-btn nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p>Hello, I'm</p>
+        <h1>Arnab Manna</h1>
+        <h2 class="role">Web Developer</h2>
+        <p class="lead">B.Tech Computer Science graduate (2025) from JIS University, Kolkata. I build clean, responsive
+          and interactive web apps with HTML, CSS and JavaScript, and I practise problem solving on LeetCode and
+          CodeChef.</p>
+        <div class="btn-row">
+          <a class="btn" href="projects.html">View Projects</a>
+          <a class="btn btn-outline" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+      <picture>
+        <source srcset="assets/profile.webp" type="image/webp">
+        <img class="avatar" src="assets/profile.png" width="480" height="480"
+          alt="Portrait of Arnab Manna in an orange hoodie">
+      </picture>
+    </section>
+
+    <!-- Tech stack: icons only, name shows on hover or keyboard focus -->
+    <section class="section container reveal" aria-labelledby="skills-h">
+      <h2 id="skills-h" class="section-title">Tech Stack</h2>
+      <ul class="tech-grid">
+        <li class="tech" tabindex="0" data-name="C++"><img src="assets/icons/cplusplus.svg" alt="C++" title="C++"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="C"><img src="assets/icons/c.svg" alt="C" title="C" width="48"
+            height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="HTML5"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="CSS3"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="JavaScript"><img src="assets/icons/javascript.svg" alt="JavaScript"
+            title="JavaScript" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="React"><img src="assets/icons/react.svg" alt="React" title="React"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="Node.js"><img src="assets/icons/nodejs.svg" alt="Node.js"
+            title="Node.js" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="Express.js"><img class="mono" src="assets/icons/express.svg"
+            alt="Express.js" title="Express.js" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="MongoDB"><img src="assets/icons/mongodb.svg" alt="MongoDB"
+            title="MongoDB" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="MySQL"><img src="assets/icons/mysql.svg" alt="MySQL" title="MySQL"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="Git"><img src="assets/icons/git.svg" alt="Git" title="Git" width="48"
+            height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="GitHub"><img class="mono" src="assets/icons/github.svg" alt="GitHub"
+            title="GitHub" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="VS Code"><img src="assets/icons/vscode.svg" alt="VS Code"
+            title="VS Code" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="Python"><img src="assets/icons/python.svg" alt="Python" title="Python"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="Pytest"><img src="assets/icons/pytest.svg" alt="Pytest" title="Pytest"
+            width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="TypeScript"><img src="assets/icons/typescript.svg" alt="TypeScript"
+            title="TypeScript" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="postman"><img src="assets/icons/postman.svg" alt="postman"
+            title="postman" width="48" height="48" loading="lazy"></li>
+        <li class="tech" tabindex="0" data-name="jupyter"><img src="assets/icons/jupyter.svg" alt="jupyter"
+            title="jupyter" width="48" height="48" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <!-- Featured projects -->
+    <section class="section container reveal" aria-labelledby="feat-h">
+      <h2 id="feat-h" class="section-title">Featured Projects</h2>
+      <div class="grid grid-2">
+        <article class="card project reveal" data-category="javascript">
+          <h3>Sorting Visualizer</h3>
+          <p>Interactive algorithm visualizer supporting Bubble, Selection, Insertion, Merge, Quick, and Heap Sort with
+            customizable array size and speed controls.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://sorting-visualizer-ochre-two.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Sorting-Visualizer" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+        <article class="card project reveal" data-category="webapps">
+          <h3>Weather App</h3>
+          <p>Responsive real-time weather app using the OpenWeather API for current weather, forecast and air quality,
+            with location search, dynamic backgrounds and a light/dark toggle.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://weather-app-by-arnab-manna.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Weather_App" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+      </div>
+      <p class="center"><a class="btn" href="projects.html">See All Projects</a></p>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Arnab Manna. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="social" href="https://github.com/ArnabM10" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub"><img class="mono" src="assets/icons/github.svg" alt="" width="28"
+              height="28"></a></li>
+        <li><a class="social" href="https://www.linkedin.com/in/arnab-manna24/" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin.svg" alt=""
+              width="28" height="28"></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

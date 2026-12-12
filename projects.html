@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Arnab Manna</title>
+  <meta name="description" content="Live web projects by Arnab Manna.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Sticky navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Arnab<span>.</span></a>
+      <ul id="menu" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">🌓</button>
+      <button class="icon-btn nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section" aria-labelledby="proj-h">
+      <h1 id="proj-h" class="section-title">Projects</h1>
+
+      <!-- Filter buttons: handled in js/script.js via data-filter -->
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="javascript" aria-pressed="false">JavaScript</button>
+        <button class="filter-btn" data-filter="webapps" aria-pressed="false">Web Apps</button>
+      </div>
+      <div class="grid grid-2">
+
+        <!-- Sorting Visualizer -->
+        <article class="card project reveal" data-category="javascript">
+          <h3>Sorting Visualizer</h3>
+          <p>Interactive algorithm visualizer supporting Bubble, Selection, Insertion, Merge, Quick, and Heap Sort with
+            customizable array size and speed controls.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://sorting-visualizer-ochre-two.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Sorting-Visualizer" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+
+        <!-- Weather App -->
+        <article class="card project reveal" data-category="webapps">
+          <h3>Weather App</h3>
+          <p>Responsive real-time weather app using the OpenWeather API for current weather, forecast and air quality,
+            with location search, dynamic backgrounds and a light/dark toggle.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://weather-app-by-arnab-manna.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Weather_App" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+
+        <!-- Random Password Generator -->
+        <article class="card project reveal" data-category="javascript">
+          <h3>Random Password Generator</h3>
+          <p>Customizable password generator with length controls and toggles for uppercase, lowercase, numbers, and
+            symbols.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://arnabm10.github.io/Random_Password_Generator/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Random_Password_Generator"
+              target="_blank" rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+
+        <!-- Number Guess Game -->
+        <article class="card project reveal" data-category="webapps">
+          <h3>Number Guess Game</h3>
+          <p>Interactive browser game where players guess the secret number within 10 attempts, with score tracking and
+            instant reset.</p>
+          <div class="chips"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48"
+              loading="lazy"><img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48"
+              loading="lazy"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48"
+              height="48" loading="lazy"></div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://guess-number-arnab.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/Guess-Number" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+
+        <!-- To-Do List App -->
+        <article class="card project reveal" data-category="webapps">
+          <h3>To-Do List App</h3>
+          <p>React-based task manager for adding, tracking and clearing everyday tasks in a clean, simple interface.</p>
+          <div class="chips">
+            <img src="assets/icons/react.svg" alt="React" title="React" width="48" height="48" loading="lazy">
+            <img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48"
+              loading="lazy">
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://todolistarnab.netlify.app/" target="_blank"
+              rel="noopener noreferrer">Live
+              Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/ToDo_List" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+
+        <!-- QR Code Generator -->
+        <article class="card project reveal" data-category="javascript">
+          <h3>QR Code Generator</h3>
+          <p>Simple web tool that turns any text or URL into a scannable QR code in one click.</p>
+          <div class="chips">
+            <img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="48" height="48" loading="lazy">
+            <img src="assets/icons/css3.svg" alt="CSS3" title="CSS3" width="48" height="48" loading="lazy">
+            <img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48"
+              loading="lazy">
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-sm" href="https://arnabm10.github.io/QR-Code-Generator/" target="_blank"
+              rel="noopener noreferrer">Live Demo</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/ArnabM10/QR-Code-Generator" target="_blank"
+              rel="noopener noreferrer">GitHub Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Arnab Manna. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="social" href="https://github.com/ArnabM10" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub" title="GitHub"><img class="mono" src="assets/icons/github.svg" alt="" width="28"
+              height="28"></a></li>
+        <li><a class="social" href="https://www.linkedin.com/in/arnab-manna24/" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><img src="assets/icons/linkedin.svg" alt=""
+              width="28" height="28"></a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Dependencies and logs (not used now, but safe to ignore)
+node_modules/
+npm-debug.log*
+
+# Environment files (never publish secrets)
+.env
+.env.*
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
